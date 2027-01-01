@@ -30,4 +30,4 @@ thiserror.workspace = true
 tiny_http = "0.12"
 
 [target.'cfg(target_os = "linux")'.dev-dependencies]
-litesvm = "0.7.1"
+litesvm = "0.18.6"
