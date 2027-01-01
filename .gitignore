@@ -1,0 +1,9 @@
+/target
+/.devnet_demo
+*.sec.asc
+*.secret.asc
+wallet.json
+*.keypair.json
+*-keypair.json
+.env*
+!.env.example

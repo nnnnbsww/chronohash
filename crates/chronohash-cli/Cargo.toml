@@ -1,0 +1,23 @@
+[package]
+name = "chronohash-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "CLI for OpenPGP and post-quantum hash notarization on Solana"
+
+[[bin]]
+name = "chronohash"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+base64.workspace = true
+chrono.workspace = true
+chronohash-core = { path = "../chronohash-core", version = "0.1.0" }
+clap.workspace = true
+serde_json.workspace = true
+solana-sdk.workspace = true
+rpassword = "7"
+tempfile = "3"
+zeroize = "1"
